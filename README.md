@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/liquidity-pulse-banner.svg" alt="Liquidity Pulse" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="Liquidity Pulse" width="100%" />
 </p>
 
 # Liquidity Pulse
